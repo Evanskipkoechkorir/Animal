@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Trails Travel Agency</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f9ff;
+      margin: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    .destination {
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      padding: 15px;
+      margin: 20px auto;
+      max-width: 600px;
+      background: #fff;
+    }
+
+    .destination img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    /* tropical destinations */
+    .tropical h2 {
+      color: #f7325e; /* header color */
+      font-family: fantasy;
+    }
+    .tropical p {
+      color: #7dc410; /* text color */
+      font-family: fantasy;
+    }
+
+    /* popular destination */
+    .popular {
+      border: 3px solid gold;
+      box-shadow: 0 0 10px gold;
+      background: #fffbea;
+    }
+
+    /* when popular + tropical */
+    .popular.tropical h2 {
+      color: #f7325e; /* still tropical heading */
+    }
+    .popular.tropical p {
+      color: #7dc410;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌍 Happy Trails Travel Agency</h1>
+
+  <!-- Tropical Destination -->
+  <div class="destination tropical">
+    <h2>Maldives</h2>
+    <img src="https://via.placeholder.com/600x300?text=Maldives+Beach" alt="Maldives Beach">
+    <p>Experience crystal-clear waters, white sand beaches, and endless sunshine in the Maldives.</p>
+    <a href="https://visitmaldives.com">Learn More</a>
+  </div>
+
+  <!-- Popular + Tropical Destination -->
+  <div class="destination tropical popular">
+    <h2>Bali</h2>
+    <img src="https://via.placeholder.com/600x300?text=Bali+Paradise" alt="Bali Beach">
+    <p>Bali is a tropical paradise filled with culture, temples, and breathtaking beaches. Our most popular destination!</p>
+    <a href="https://www.balitourismboard.org">Learn More</a>
+  </div>
+
+  <!-- Regular Destination -->
+  <div class="destination">
+    <h2>Paris</h2>
+    <img src="https://via.placeholder.com/600x300?text=Eiffel+Tower" alt="Eiffel Tower">
+    <p>Stroll through the romantic streets of Paris and marvel at the Eiffel Tower.</p>
+    <a href="https://en.parisinfo.com">Learn More</a>
+  </div>
+
+</body>
+</html>
